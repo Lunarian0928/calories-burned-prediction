@@ -29,3 +29,6 @@ Thumbs.db
 
 # 환경변수
 .env
+
+# 편집기 설정
+.idea/
